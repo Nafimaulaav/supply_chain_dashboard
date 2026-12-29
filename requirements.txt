@@ -1,0 +1,9 @@
+streamlit
+plotly
+pandas
+numpy
+sqlalchemy
+pymysql
+scikit-learn
+joblib
+python-dotenv
